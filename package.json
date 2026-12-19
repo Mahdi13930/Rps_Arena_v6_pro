@@ -1,0 +1,16 @@
+{
+  "name": "rps-arena-pro-6",
+  "version": "6.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "ws": "^8.18.3",
+    "qrcode": "^1.5.4",
+    "pg": "^8.16.3"
+  }
+}
